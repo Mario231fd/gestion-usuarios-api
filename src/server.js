@@ -1,3 +1,5 @@
+require("dotenv").config();
+
 const express = require("express");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
@@ -789,7 +791,7 @@ async function iniciar() {
 
   console.log("Grupos iniciales comprobados correctamente.");
 
-  app.listen(PORT, "127.0.0.1", () => {
+  app.listen(PORT, "0.0.0.0", () => {
     console.log(`API disponible en http://localhost:${PORT}`);
   });
 }

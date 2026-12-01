@@ -1,3 +1,5 @@
+require("dotenv").config();
+
 const bcrypt = require("bcryptjs");
 const prisma = require("../src/db");
 
@@ -48,7 +50,7 @@ async function main() {
     data: {
       nombre: "Administrador",
       apellidos: "Inicial",
-      email:"admin@local.test",
+      email,
       passwordHash,
       rol: "ADMIN",
       grupoId: grupo.id
